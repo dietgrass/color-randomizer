@@ -8,4 +8,4 @@ CSS
 Javascript
 
 
-To run, open index.html
+To run, open website.html
